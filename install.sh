@@ -2,31 +2,31 @@
 
 # Paths Section
 DEST_DIR="$HOME"
-CONF_DIR="$DEST_DIR/.config"
-RC_DIR="zsh/oh-my-zsh/templates"
-PLUG_DIR="zsh/oh-my-zsh/plugins"
-CST_DIR="zsh/oh-my-zsh/custom"
+GIT_DIR="$DEST_DIR/ztux"
+CONFIG_DIR="$DEST_DIR/.config"
+PLUGIN_PATH="$CONFIG_DIR/zsh/plugins"
+THEME_PATH="$CONFIG_DIR/zsh/theme"
+HSS_REPO="https://github.com/zsh-users/zsh-history-substring-search.git"
+ZAS_REPO="https://github.com/zsh-users/zsh-autosuggestions.git"
+SH_REPO="https://github.com/zsh-users/zsh-syntax-highlighting.git"
+P10K_REPO="https://github.com/romkatv/powerlevel10k.git"
 
 # Extraxtions
-tar -xvf Plugins/Plugins.tar.xz -C $PLUG_DIR
-tar -xvf Plugins/Additional-plugins.tar.xz -C $CST_DIR/plugins
-tar -xvf Themes/powerlevel10k.tar.xz -C $CST_DIR/themes
-tar -xvf 'Fonts/MesloLGS NF.tar.xz' -C $DEST_DIR/.local/share/fonts
-# Copy Pasting
-if [ -d "$CONF_DIR/zsh" ]; then
-  rm -rf "$CONF_DIR/zsh"
-fi
-  cp -r zsh/ $CONF_DIR/zsh
-  echo ...Configuration Folder is Ready...
-if [ -f "$DEST_DIR/.zshrc" ]; then
-  rm -rf "$DEST_DIR/.zshrc"
-fi
-  cp -r $RC_DIR/zshrc.zsh-template $DEST_DIR/.zshrc
-if [ ! -f "$DEST_DIR/.zcompdump" ]; then
-  rm -rf "$DEST_DIR/.zcompdump"
-fi  
-  ln -s $CONF_DIR/zsh/oh-my-zsh/config/.zcompdump $DEST_DIR
-clear  
-  echo ...All Set... 
-  echo ...close and relaunch the terminal for further configurations...
-exit
+echo "=====setup-begins====="
+git clone https://github.com/Nor-darkstar/ztux.git
+mv "$GIT_DIR/.zshrc" "~/.zshrc"
+cp -r "$GIT_DIR/ "~/"
+echo "=====All Files Placed====="
+git clone "$HSS_REPO" "$PLUGIN_PATH/zsh-history-substring-search"
+echo "=====zsh-history-substring-search-placed====="
+git clone "$ZAS_REPO" "$PLUGIN_PATH/zsh-autosuggestions"
+echo "=====zsh-autosuggestions-placed====="
+git clone "$SH_REPO" "$PLUGIN_PATH/zsh-syntax-highlighting"
+echo "=====zsh-syntax-highlighting-placed====="
+git clone "$P10K_REPO" "$THEME_PATH/zsh-theme-powerlevel10k"
+echo "=====powerlevel10k-theme-places
+
+
+echo "================================"
+echo "       SETUP COMPLETED"
+echo "================================"

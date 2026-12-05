@@ -1,8 +1,7 @@
 #!/bin/bash
 
-CONFIG_DIR="$HOME/.config"
-PLUGIN_PATH="$CONFIG_DIR/zsh/plugins"
-THEME_PATH="$CONFIG_DIR/zsh/theme"
+PLUGIN_PATH="$HOME/.config/zsh/plugins"
+THEME_PATH="$HOME/.config/zsh/theme"
 
 HSS_REPO="https://github.com/zsh-users/zsh-history-substring-search.git"
 ZAS_REPO="https://github.com/zsh-users/zsh-autosuggestions.git"

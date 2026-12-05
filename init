@@ -1,6 +1,6 @@
 #!/bin/bash
 
-CONFIG_DIR="~/.config"
+CONFIG_DIR="$HOME/.config"
 PLUGIN_PATH="$CONFIG_DIR/zsh/plugins"
 THEME_PATH="$CONFIG_DIR/zsh/theme"
 

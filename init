@@ -26,6 +26,11 @@ echo "=====zsh-syntax-highlighting-placed====="
 git clone "$P10K_REPO" "$THEME_PATH/zsh-theme-powerlevel10k"
 echo "=====powerlevel10k-theme-places
 
+rm -rf ~/LICENSE
+rm -rf ~/README.md
+rm -rf ~/.git
+rm -rf ~/ztux
+echo "==misc-cleared=="
 
 echo "================================"
 echo "       SETUP COMPLETED"

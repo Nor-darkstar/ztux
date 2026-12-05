@@ -16,3 +16,7 @@ fi
 if [[ -e ~/.config/zsh/profile/profile ]]; then
   source ~/.config/zsh/profile/profile
 fi
+# zsh theme powerlevel10k
+if [[ -e ~/.config/zsh/themes/theme.rc ]]; then
+  source ~/.config/zsh/themes/theme.rc
+fi

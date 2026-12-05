@@ -24,7 +24,7 @@ echo "=====zsh-autosuggestions-placed====="
 git clone "$SH_REPO" "$PLUGIN_PATH/zsh-syntax-highlighting"
 echo "=====zsh-syntax-highlighting-placed====="
 git clone "$P10K_REPO" "$THEME_PATH/zsh-theme-powerlevel10k"
-echo "=====powerlevel10k-theme-places
+echo "=====powerlevel10k-theme-places====="
 
 rm -rf ~/LICENSE
 rm -rf ~/README.md

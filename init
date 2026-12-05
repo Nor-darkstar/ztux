@@ -2,7 +2,6 @@
 
 # Paths Section
 DEST_DIR="$HOME"
-GIT_DIR="$DEST_DIR/ztux"
 CONFIG_DIR="$DEST_DIR/.config"
 PLUGIN_PATH="$CONFIG_DIR/zsh/plugins"
 THEME_PATH="$CONFIG_DIR/zsh/theme"
@@ -15,7 +14,7 @@ P10K_REPO="https://github.com/romkatv/powerlevel10k.git"
 echo "=====setup-begins====="
 git clone https://github.com/Nor-darkstar/ztux.git
 #mv "$GIT_DIR/.zshrc" "~/.zshrc"
-cp -rf $GIT_DIR/. ~/
+cp -rf ztux/ ~/
 echo "=====All Files Placed====="
 git clone "$HSS_REPO" "$PLUGIN_PATH/zsh-history-substring-search"
 echo "=====zsh-history-substring-search-placed====="
